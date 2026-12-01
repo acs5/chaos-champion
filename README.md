@@ -6,7 +6,7 @@ A Path of Exile 2 crafting stopper. You keep spamming Chaos Orbs as normal.
 Chaos Champion reads the item tooltip off the screen after every click. When
 a modifier you picked (from poe2db) rolls at the tier you want, it **pauses
 your left clicks into the game** until you dismiss its alert. That way you
-can't roll over the item you were looking for.
+can't roll over the modifier you were looking for.
 
 It never clicks for you and doesn't read game memory. It looks at the
 screen and holds back your own clicks. The only key it ever touches is
