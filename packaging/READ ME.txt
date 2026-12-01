@@ -1,0 +1,55 @@
+CHAOS CHAMPION  -  Path of Exile 2 craft stopper
+made by Alex Carlton
+==================================================
+
+Spam your Chaos Orbs as normal. Chaos Champion reads the item tooltip off
+your screen after every click. When a modifier you picked rolls (at the tier
+you want), it plays the Divine Orb drop sound and pauses your clicks into
+the game until you answer its popup. You can't roll past the item you were
+looking for.
+
+It never clicks for you and doesn't read game memory. It looks at the
+screen and holds back your own clicks. The only key it can press is Shift,
+and only if you turn on "Hold Shift for me".
+
+
+GETTING STARTED
+---------------
+1. Double-click ChaosChampion.exe (no install needed).
+2. Craft page: pick the item class (e.g. "Body Armours (Int)"). Expand a
+   modifier and double-click a tier. That tier or better becomes a target.
+   Socketables like Katla's Gloom or Kolr's Hunt have their own sections.
+3. Scanner page: click "Select tooltip region", hover your item in game
+   within 3 seconds, then drag a box around the tooltip. Check that the
+   "Last scan" box lists the item's mods correctly.
+4. Click ARM and spam Chaos Orbs. When a target hits:
+     Done          = unlock and stop scanning
+     Keep rolling  = unlock and carry on (it won't stop again for that mod
+                     while it stays on the item; if it rolls off and comes
+                     back, that's a new hit)
+
+Tip: turn on "Hold Shift for me while armed" (Scanner > Options) and the
+app holds Shift down for you while PoE2 is the active window, so you only
+click. It lets go when a target hits, when you disarm or switch windows.
+
+The Roll log page lists every roll and has a search box (try "spirit t1"
+or "hit").
+
+
+GOOD TO KNOW
+------------
+* Windows 10 or 11. Run PoE2 in Windowed Fullscreen or Windowed mode.
+  Exclusive fullscreen can't be read and hides the popup.
+* If you run PoE2 as administrator, run Chaos Champion as administrator too.
+* It uses Windows' built-in English text recognition. If scans come back
+  empty, add "English (United States)" under Settings > Time & language >
+  Language & region.
+* Modifier data comes from poe2db.tw. The Divine drop sound is downloaded
+  from FilterBlade the first time it's needed. Both need internet once.
+* Windows may show "Windows protected your PC" the first time, because the
+  exe isn't code-signed. Click "More info" > "Run anyway".
+* Your settings and roll logs are kept in
+      %LOCALAPPDATA%\ChaosChampion
+  ("Open folder" on the Roll log page opens it).
+
+Made by Alex Carlton.

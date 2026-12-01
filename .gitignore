@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Build output (publish the exe as a GitHub Release instead)
+dist/
+build/
+*.build/
+*.dist/
+*.onefile-build/
+
+# Runtime data: poe2db cache and roll logs are re-created on first run
+data/
+
+# Third-party alert sound, downloaded from FilterBlade on first use
+sounds/*.mp3
+
+# Local self-test output
+selftest.txt
